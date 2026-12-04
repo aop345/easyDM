@@ -1,0 +1,184 @@
+:root {
+  --app-bg: #f5f6f8;
+  --panel-bg: #ffffff;
+  --canvas-bg: #f8fafc;
+  --border-color: #e2e5ea;
+  --text-primary: #202733;
+  --text-secondary: #707a89;
+  --primary-color: #3478f6;
+  --success-color: #16a36a;
+  --warning-color: #d99021;
+  --error-color: #d94848;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --tab-label-padding: 12px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 3px rgba(32, 39, 51, 0.06);
+  --shadow-md: 0 8px 24px rgba(32, 39, 51, 0.12);
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 999px;
+  --edge-color: #8d9bb1;
+  --floating-bg: rgba(255, 255, 255, 0.94);
+  --sql-keyword: #2f6fed;
+  --sql-string: #b36b00;
+  --sql-comment: #6b778c;
+  --font-title: 16px;
+  --font-panel: 14px;
+  --font-body: 13px;
+  --font-small: 12px;
+  --font-status: 11px;
+  --font-code: 12px;
+}
+
+/* 深色主题逐项覆盖，避免简单反色造成语义丢失。 */
+:root[data-theme='dark'] {
+  --app-bg: #0f141b;
+  --panel-bg: #18212d;
+  --canvas-bg: #0b1119;
+  --border-color: #2a3646;
+  --text-primary: #e8edf5;
+  --text-secondary: #9aa7b8;
+  --primary-color: #6ea8ff;
+  --success-color: #3ecf8e;
+  --warning-color: #f0b45f;
+  --error-color: #ff6b6b;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --tab-label-padding: 12px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --edge-color: #4a596d;
+  --floating-bg: rgba(24, 33, 45, 0.94);
+  --sql-keyword: #8ab4ff;
+  --sql-string: #e0b070;
+  --sql-comment: #7e8da2;
+}
+
+:root[data-theme='dark'] .vue-flow__node { color: var(--text-primary); }
+:root[data-theme='dark'] .vue-flow__edge-path { stroke: var(--edge-color); }
+:root[data-theme='dark'] .vue-flow__minimap, :root[data-theme='dark'] .vue-flow__controls { background: var(--panel-bg); border-color: var(--border-color); }
+:root[data-theme='dark'] .el-dialog, :root[data-theme='dark'] .el-message-box { background: var(--panel-bg); color: var(--text-primary); }
+:root[data-theme='dark'] .el-input__wrapper, :root[data-theme='dark'] .el-select__wrapper { background: var(--canvas-bg); }
+
+* { box-sizing: border-box; }
+
+html, body, #app { height: 100%; margin: 0; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: var(--font-body);
+  color: var(--text-primary);
+  background: var(--app-bg);
+}
+
+.mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+
+.panel {
+  background: var(--panel-bg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.el-button { border-radius: var(--radius-sm) !important; }
+
+.el-tabs__header {
+  margin-bottom: 0 !important;
+  padding: var(--space-2) var(--space-3) 0;
+}
+
+.el-tabs__nav { padding-left: var(--space-2); }
+
+.el-tabs__item {
+  padding: 0 var(--tab-label-padding);
+  margin-right: var(--space-1);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+/* 内边距交给 .tab-label，确保激活横线覆盖完整标签。 */
+.explorer-tabs .el-tabs__item,
+.inspector-tabs .el-tabs__item,
+.bottom-tabs .el-tabs__item,
+.sub-tabs .el-tabs__item {
+  padding: 0 !important;
+}
+
+.tab-label {
+  display: inline-flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--tab-label-padding);
+}
+
+.el-tabs__active-bar {
+  background-color: var(--primary-color) !important;
+  border-radius: 2px;
+}
+
+.el-tabs__item.is-active {
+  background: var(--panel-bg);
+  box-shadow: 0 -2px 6px rgba(32, 39, 51, 0.06);
+}
+
+.app-dropdown-popper.el-popper {
+  margin-top: var(--space-1) !important;
+  padding: var(--space-1) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: var(--shadow-md) !important;
+}
+
+.app-dropdown-popper .el-dropdown-menu { padding: 0; }
+
+.app-dropdown-popper .el-dropdown-menu__item {
+  margin: 2px 0;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  line-height: 20px;
+}
+
+.app-dropdown-popper .el-dropdown-menu__item.is-disabled { background: transparent; }
+
+.text-secondary { color: var(--text-secondary); }
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: var(--space-4);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* 保留删除影响清单的换行。 */
+.table-impact-message .el-message-box { max-width: 560px; }
+.table-impact-message .el-message-box__message { white-space: pre-line; line-height: 1.6; max-height: 320px; overflow-y: auto; padding-right: var(--space-2); }
+.table-impact-message .el-message-box__container { align-items: flex-start; }
+.table-impact-message .el-message-box__status { top: 0; transform: none; }
+.table-impact-message .el-message-box__btns { flex-shrink: 0; }
+
+.el-button:not(.is-disabled):hover { filter: brightness(1.06); }
+.el-button:not(.is-disabled):active { transform: translateY(1px); }
+.el-button.is-disabled { opacity: 0.5; cursor: not-allowed; }
+.el-input__wrapper.is-focus, .el-select__wrapper.is-focused { box-shadow: 0 0 0 1px var(--primary-color) inset; }
+.el-input.is-error .el-input__wrapper { box-shadow: 0 0 0 1px var(--error-color) inset; }
+.el-table__row { cursor: pointer; }
+.tree-row:hover, .table-item:hover, .diagram-item:hover { background: color-mix(in srgb, var(--primary-color) 8%, transparent); }
+.app-dropdown-popper, .el-popper { border-radius: var(--radius-md) !important; box-shadow: var(--shadow-md) !important; }
+.el-dialog, .el-message-box { border-radius: var(--radius-lg) !important; box-shadow: var(--shadow-md) !important; }
+.el-tooltip__popper { font-size: var(--font-small); }
+.ui-panel { background: var(--panel-bg); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.el-tabs__item.is-active .tab-label { font-weight: 600; }
+

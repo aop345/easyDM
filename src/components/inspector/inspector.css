@@ -1,0 +1,16 @@
+.property-panel { display: flex; flex-direction: column; gap: var(--space-3); min-height: 0; }
+.object-header { display: flex; flex-direction: column; gap: 2px; padding-bottom: var(--space-2); border-bottom: 1px solid var(--border-color); }
+.object-name { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.object-meta, .source-note { color: var(--text-secondary); font-size: 11px; line-height: 1.5; }
+.source-note { padding: var(--space-2); border-radius: var(--radius-sm); background: var(--app-bg); }
+.section-title { font-weight: 600; padding-top: var(--space-2); border-top: 1px solid var(--border-color); }
+.section-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.inline-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); }
+.empty-state { color: var(--text-secondary); padding: var(--space-3); }
+.compact-table { width: 100%; font-size: 12px; }
+.mono { font-family: var(--font-mono); }
+.marker { margin-right: 2px; color: var(--primary-color); font-weight: 600; }
+.marker.pk { color: var(--warning-color); }
+.warning-text { color: var(--warning-color); font-size: 12px; line-height: 1.5; }
+.error-text { color: var(--error-color); font-size: 12px; line-height: 1.5; }
+.link-button { border: 0; background: transparent; color: var(--primary-color); cursor: pointer; padding: 0; }

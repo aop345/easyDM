@@ -1,0 +1,8 @@
+export { AI_OPERATION_DEFINITIONS, AI_OPERATION_KINDS, getOperationDefinition } from './operations'
+export type { AiFieldSchema, AiFieldType, AiOperationDefinition } from './operations'
+export { buildSystemPrompt, MANIFEST_VERSION } from './system-prompt'
+export { buildAiTools } from './tools'
+export type { AiToolDefinition } from './tools'
+export { formatExamples, AI_EXAMPLES } from './examples'
+export { buildAiContext } from './context'
+export type { AiRequestContext, ContextBuildOptions } from './context'

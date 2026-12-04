@@ -1,0 +1,53 @@
+# ========== 依赖目录 ==========
+# npm 安装的第三方包，体积大，可通过 npm install 重新生成
+node_modules/
+
+# ========== 构建与打包产物 ==========
+# Vite 生成的网页构建产物，可通过 npm run build 重新生成
+dist/
+# electron-builder 生成的安装包和解包目录，可通过 npm run build:win / build:mac 重新生成
+release/
+# 其他常见构建输出目录
+out/
+.cache/
+
+# ========== 日志与调试文件 ==========
+# 各种运行日志，不需要纳入版本管理
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========== 本地环境与敏感文件 ==========
+# 本地私有环境变量文件，可能包含密码或密钥
+.env.local
+.env.*.local
+# 代码签名证书和描述文件，绝不能提交到仓库
+*.p12
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# ========== 编辑器 / IDE 配置 ==========
+# 编辑器个人设置，因人而异
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========== 操作系统生成文件 ==========
+# macOS 和 Windows 自动生成的隐藏文件
+.DS_Store
+Thumbs.db
+
+# ========== 测试与类型检查缓存 ==========
+coverage/
+*.tsbuildinfo
+
+# ========== 浏览器验证产物 ==========
+# Playwright 截图、快照与下载文件不需要纳入版本管理
+.playwright-mcp/
+
+# 注意：以下文件需要提交，不要加入忽略列表：
+# package.json、package-lock.json、.npmrc、.codebuddy/、CODEBUDDY.md、README.md
