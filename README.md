@@ -6,10 +6,19 @@ easyDM 是一款面向个人开发者的本地优先桌面数据库物理建模�
   <img src="./src/assets/images/usage.gif" style="width:600px;height:auto;">
 </div>
 
-## 快速下载
+## 快速开始
 
-- [macOS 下载（DMG 安装包）](https://gitee.com/immediately_rich/easy-dm-dev/releases)
-- [Windows 下载（NSIS 安装包）](https://gitee.com/immediately_rich/easy-dm-dev/releases)
+```bash
+# 首次拿到项目时先安装依赖
+npm install
+
+# 打包 Windows 安装包
+npm run build:win
+
+# 打包 macOS 安装包
+npm run build:mac
+
+```
 
 ## 功能特点
 
